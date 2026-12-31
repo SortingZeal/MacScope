@@ -1,0 +1,34 @@
+# Local builds and editor state
+/bin/
+/cache/
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+._*
+*.app/
+*.dSYM/
+*.zip
+
+# Local reports and diagnostic material
+Reports/
+reports/
+*.csv
+*.html
+*.jsonl
+*.pdf
+*.log
+*.ips
+*.diag
+*.trace
+*.crash
+*.profraw
+
+# Local configuration and signing material
+.env
+.env.*
+*.p12
+*.key
+*.pem
+*.mobileprovision
